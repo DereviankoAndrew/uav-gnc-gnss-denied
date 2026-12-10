@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnc"
+version = "0.0.1"
+description = "Full GNC stack for a GNSS-denied fixed-wing UAV, in simulation"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.1", "scipy>=1.14", "matplotlib>=3.9", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+fast = ["numba"]
+
+[tool.setuptools.packages.find]
+include = ["gnc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
