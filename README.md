@@ -1,6 +1,6 @@
 # GNSS-Denied Fixed-Wing UAV: Full GNC Stack in Simulation
 
-![tests](https://github.com/<your-username>/uav-gnc-gnss-denied/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/DereviankoAndrew/uav-gnc-gnss-denied/actions/workflows/tests.yml/badge.svg)
 
 A small fixed-wing UAV flies a waypoint mission. Partway through, GNSS is **jammed** and then **spoofed**.
 The UAV keeps flying on inertial navigation plus terrain/visual aiding, detects the spoofing, and reports
